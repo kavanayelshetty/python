@@ -146,3 +146,14 @@ print("Word frequency:")
 for word, count in frequency.items():
     print(word, ":", count)
     
+password = "Python@123"
+
+if len(password) >= 8:
+    print("Strong length")
+else:
+    print("Weak password")
+
+if "@" in password or "#" in password:
+    print("Contains special character")
+else:
+    print("No special character")
