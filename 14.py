@@ -172,12 +172,3 @@ print("Total:", total)
 print("Discount:", discount)
 print("Final bill:", final_bill)    
 
-sentence = "python is easy and python is powerful"
-
-words = sentence.split()
-count = {}
-
-for word in words:
-    count[word] = count.get(word, 0) + 1
-
-print(count)
