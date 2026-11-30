@@ -158,19 +158,6 @@ if "@" in password or "#" in password:
 else:
     print("No special character")
     
-items = [120, 250, 80, 150]
-
-total = sum(items)
-discount = 0
-
-if total > 500:
-    discount = total * 0.10
-
-final_bill = total - discount
-
-print("Total:", total)
-print("Discount:", discount)
-print("Final bill:", final_bill)    
 
 num = 153
 temp = num
