@@ -180,9 +180,3 @@ sorted_marks = sorted(marks.items(), key=lambda x: x[1])
 for name, mark in sorted_marks:
     print(name, mark)    
     
-numbers = [10, 20, 30, 40, 50]
-
-rotated = numbers[-2:] + numbers[:-2]
-
-print("Original list:", numbers)
-print("Rotated list:", rotated)    
