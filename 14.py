@@ -173,10 +173,3 @@ if total == num:
 else:
     print("Not an Armstrong number")
     
-marks = {"Asha": 85, "Riya": 92, "John": 78, "Sam": 88}
-
-sorted_marks = sorted(marks.items(), key=lambda x: x[1])
-
-for name, mark in sorted_marks:
-    print(name, mark)    
-    
