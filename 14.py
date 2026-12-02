@@ -192,11 +192,3 @@ for i in a:
 
 print("Common elements:", common)    
 
-password = "Python@123"
-
-if len(password) < 6:
-    print("Weak Password")
-elif password.isalnum():
-    print("Medium Password")
-else:
-    print("Strong Password")
