@@ -173,3 +173,11 @@ if total == num:
 else:
     print("Not an Armstrong number")
     
+num = 5
+
+words = ["Zero", "One", "Two", "Three", "Four",
+         "Five", "Six", "Seven", "Eight", "Nine"]
+
+print("Number:", num)
+print("In words:", words[num])   
+    
