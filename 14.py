@@ -181,3 +181,13 @@ words = ["Zero", "One", "Two", "Three", "Four",
 print("Number:", num)
 print("In words:", words[num])   
     
+a = [10, 20, 30, 40, 50]
+b = [30, 40, 60, 70]
+
+common = []
+
+for i in a:
+    if i in b:
+        common.append(i)
+
+print("Common elements:", common)    
