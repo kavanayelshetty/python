@@ -233,3 +233,12 @@ for i in range(len(matrix)):
     total += matrix[i][i]
 
 print("Diagonal Sum:", total)    
+
+seats = [101, 102, 103, 104, 105]
+booked = [102, 104]
+
+for seat in seats:
+    if seat not in booked:
+        print("Seat", seat, "is available")
+    else:
+        print("Seat", seat, "is booked")
