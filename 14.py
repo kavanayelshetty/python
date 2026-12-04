@@ -211,3 +211,12 @@ rotated = numbers[-2:] + numbers[:-2]
 print("Original:", numbers)
 print("Rotated:", rotated)    
 
+borrowed_days = 18
+free_days = 7
+fine_per_day = 5
+
+if borrowed_days > free_days:
+    fine = (borrowed_days - free_days) * fine_per_day
+    print("Library Fine: ₹", fine)
+else:
+    print("No Fine")
