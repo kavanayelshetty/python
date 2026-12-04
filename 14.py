@@ -220,3 +220,16 @@ if borrowed_days > free_days:
     print("Library Fine: ₹", fine)
 else:
     print("No Fine")
+    
+matrix = [
+    [2, 4, 6],
+    [1, 5, 9],
+    [3, 7, 8]
+]
+
+total = 0
+
+for i in range(len(matrix)):
+    total += matrix[i][i]
+
+print("Diagonal Sum:", total)    
