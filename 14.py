@@ -254,3 +254,12 @@ else:
 
 print("Units Consumed:", units)
 print("Electricity Bill: ₹", bill)
+
+import statistics
+
+marks = [78, 85, 92, 67, 88, 95, 72]
+
+print("Highest Marks:", max(marks))
+print("Lowest Marks:", min(marks))
+print("Average:", statistics.mean(marks))
+print("Median:", statistics.median(marks))
