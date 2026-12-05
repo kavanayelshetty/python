@@ -242,3 +242,20 @@ for seat in seats:
         print("Seat", seat, "is available")
     else:
         print("Seat", seat, "is booked")
+        
+correct_pin = 2468
+attempts = 3
+
+while attempts > 0:
+    entered_pin = int(input("Enter your PIN: "))
+
+    if entered_pin == correct_pin:
+        print("Login Successful!")
+        break
+    else:
+        attempts -= 1
+        print("Wrong PIN!")
+        print("Attempts left:", attempts)
+
+if attempts == 0:
+    print("Card Blocked!")
