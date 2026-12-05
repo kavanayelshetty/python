@@ -243,3 +243,14 @@ for seat in seats:
     else:
         print("Seat", seat, "is booked")
         
+units = 180
+
+if units <= 100:
+    bill = units * 2
+elif units <= 200:
+    bill = 100 * 2 + (units - 100) * 4
+else:
+    bill = 200 * 2 + (units - 200) * 6
+
+print("Units Consumed:", units)
+print("Electricity Bill: ₹", bill)
