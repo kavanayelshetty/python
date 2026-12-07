@@ -255,3 +255,28 @@ else:
 print("Units Consumed:", units)
 print("Electricity Bill: ₹", bill)
 
+balance = 5000
+
+def wallet():
+    global balance
+    print("1. Check Balance")
+    print("2. Add Money")
+    print("3. Spend Money")
+
+    choice = int(input("Enter choice: "))
+
+    if choice == 1:
+        print("Balance:", balance)
+    elif choice == 2:
+        amount = int(input("Enter amount: "))
+        balance += amount
+        print("Money added successfully!")
+    elif choice == 3:
+        amount = int(input("Enter amount: "))
+        if amount <= balance:
+            balance -= amount
+            print("Payment successful!")
+        else:
+            print("Insufficient balance")
+
+wallet()
