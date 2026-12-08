@@ -287,14 +287,3 @@ for i in range(5, 0, -1):
 
 print("Time's up!")
 
-sentence = "python is easy and python is powerful"
-
-words = sentence.split()
-result = []
-
-for word in words:
-    if word not in result:
-        result.append(word)
-
-print(" ".join(result))
-
