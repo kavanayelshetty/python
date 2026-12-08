@@ -293,17 +293,3 @@ print("Word Frequency:")
 for word, count in frequency.items():
     print(word, ":", count)
     
-seats = 20
-
-print("Welcome to Movie Booking")
-print("Available seats:", seats)
-
-tickets = int(input("Enter number of tickets: "))
-
-if tickets <= seats and tickets > 0:
-    seats -= tickets
-    print("Booking successful!")
-    print("Total price:", tickets * 150)
-    print("Remaining seats:", seats)
-else:
-    print("Seats not available")    
