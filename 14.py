@@ -279,3 +279,10 @@ def wallet():
         else:
             print("Insufficient balance")
 
+import time
+
+for i in range(5, 0, -1):
+    print("Countdown:", i)
+    time.sleep(1)
+
+print("Time's up!")
