@@ -273,3 +273,10 @@ student = {
 result = list(student.items())
 
 print(result)    
+
+numbers = [10, 20, 30, 40, 50, 60]
+
+rotated = numbers[-2:] + numbers[:-2]
+
+print("Original:", numbers)
+print("Rotated:", rotated)
