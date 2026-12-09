@@ -255,3 +255,11 @@ else:
 print("Units Consumed:", units)
 print("Electricity Bill: ₹", bill)
 
+num = 9
+square = num ** 2
+digit_sum = sum(int(digit) for digit in str(square))
+
+if digit_sum == num:
+    print("Neon Number")
+else:
+    print("Not a Neon Number")
