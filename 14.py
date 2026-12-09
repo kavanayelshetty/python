@@ -263,3 +263,13 @@ if digit_sum == num:
     print("Neon Number")
 else:
     print("Not a Neon Number")
+    
+student = {
+    "name": "Ananya",
+    "age": 20,
+    "branch": "CSE"
+}
+
+result = list(student.items())
+
+print(result)    
