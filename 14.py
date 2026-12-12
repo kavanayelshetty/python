@@ -264,19 +264,14 @@ if digit_sum == num:
 else:
     print("Not a Neon Number")
     
-student = {
-    "name": "Ananya",
-    "age": 20,
-    "branch": "CSE"
-}
+text = "programming"
 
-result = list(student.items())
+frequency = {}
 
-print(result)    
+for ch in text:
+    frequency[ch] = frequency.get(ch, 0) + 1
 
-numbers = [10, 20, 30, 40, 50, 60]
+print("Character frequency:", frequency)
 
-rotated = numbers[-2:] + numbers[:-2]
-
-print("Original:", numbers)
-print("Rotated:", rotated)
+most = max(frequency, key=frequency.get)
+print("Most frequent character:", most)
