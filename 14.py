@@ -289,3 +289,10 @@ if total == num:
     print("Armstrong Number")
 else:
     print("Not an Armstrong Number")
+    
+student1 = {"name": "Aman", "age": 20}
+student2 = {"course": "Python", "year": 2}
+
+student1.update(student2)
+
+print("Merged Dictionary:", student1)    
