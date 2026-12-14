@@ -367,3 +367,26 @@ for i in range(len(roman)):
         total += values[roman[i]]
 
 print("Integer:", total)
+
+sentence = "python is easy and python is powerful"
+
+words = sentence.split()
+result = []
+
+for word in words:
+    if word not in result:
+        result.append(word)
+
+print(" ".join(result))
+
+days = 18
+
+if days <= 7:
+    fine = 0
+elif days <= 14:
+    fine = (days - 7) * 2
+else:
+    fine = (7 * 2) + (days - 14) * 5
+
+print("Days late:", days)
+print("Library fine: ₹", fine)
