@@ -316,3 +316,16 @@ final_amount = total - discount
 print("Total:", total)
 print("Discount:", discount)
 print("Final Bill:", final_amount)
+
+text = "programming"
+
+frequency = {}
+
+for char in text:
+    frequency[char] = frequency.get(char, 0) + 1
+
+print("Character Frequency:", frequency)
+
+most_common = max(frequency, key=frequency.get)
+
+print("Most frequent character:", most_common)
