@@ -329,3 +329,23 @@ print("Character Frequency:", frequency)
 most_common = max(frequency, key=frequency.get)
 
 print("Most frequent character:", most_common)
+
+items = {
+    "Book": 120,
+    "Pen": 20,
+    "Bag": 650,
+    "Bottle": 150
+}
+
+total = 0
+
+for item, price in items.items():
+    print(item, ":", price)
+    total += price
+
+discount = total * 0.10
+final_amount = total - discount
+
+print("Total:", total)
+print("Discount:", discount)
+print("Final Bill:", final_amount)
