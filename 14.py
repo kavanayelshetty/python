@@ -368,14 +368,3 @@ for i in range(len(roman)):
 
 print("Integer:", total)
 
-sentence = "python is easy and python is powerful"
-
-words = sentence.split()
-result = []
-
-for word in words:
-    if word not in result:
-        result.append(word)
-
-print(" ".join(result))
-
