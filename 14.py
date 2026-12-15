@@ -350,3 +350,10 @@ print("Total:", total)
 print("Discount:", discount)
 print("Final Bill:", final_amount)
 
+sentence = "Python programming is interesting"
+
+words = sentence.split()
+longest = max(words, key=len)
+
+print("Longest word:", longest)
+print("Length:", len(longest))
