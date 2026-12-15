@@ -357,3 +357,15 @@ longest = max(words, key=len)
 
 print("Longest word:", longest)
 print("Length:", len(longest))
+
+books = ["Python", "Java", "C Programming"]
+
+borrowed = "Java"
+
+if borrowed in books:
+    books.remove(borrowed)
+    print(borrowed, "has been borrowed")
+else:
+    print("Book not available")
+
+print("Available books:", books)
