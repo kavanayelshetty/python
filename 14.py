@@ -379,14 +379,3 @@ for word in words:
 
 print(" ".join(result))
 
-days = 18
-
-if days <= 7:
-    fine = 0
-elif days <= 14:
-    fine = (days - 7) * 2
-else:
-    fine = (7 * 2) + (days - 14) * 5
-
-print("Days late:", days)
-print("Library fine: ₹", fine)
