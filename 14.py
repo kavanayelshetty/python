@@ -388,3 +388,13 @@ if total == num:
     print("Strong Number")
 else:
     print("Not a Strong Number")
+    
+numbers = [2, 4, 2, 6, 8, 4, 10]
+
+unique = []
+
+for num in numbers:
+    if num not in unique:
+        unique.append(num)
+
+print("Unique elements:", unique)    
