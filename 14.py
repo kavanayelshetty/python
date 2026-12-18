@@ -399,17 +399,3 @@ for num in numbers:
 
 print("Unique elements:", unique)   
 
-num = 123456
-total = 0
-position = 1
-
-while num > 0:
-    digit = num % 10
-
-    if position % 2 == 0:
-        total += digit
-
-    position += 1
-    num //= 10
-
-print("Sum:", total) 
