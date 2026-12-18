@@ -1,4 +1,3 @@
-
 num = 7
 
 for i in range(1, 11):
@@ -398,3 +397,11 @@ numbers = [1, 2, 3, 5, 6]
 for i in range(1, 7):
     if i not in numbers:
         print("Missing number:", i)
+        
+str1 = "listen"
+str2 = "silent"
+
+if sorted(str1) == sorted(str2):
+    print("Anagrams")
+else:
+    print("Not Anagrams")        
