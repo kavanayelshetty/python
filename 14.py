@@ -406,3 +406,8 @@ if sorted(str1) == sorted(str2):
 else:
     print("Not Anagrams")        
     
+numbers = [12, 45, 23, 67, 34]
+
+numbers.sort()
+
+print("Second largest:", numbers[-2])
