@@ -411,3 +411,13 @@ numbers = [12, 45, 23, 67, 34]
 numbers.sort()
 
 print("Second largest:", numbers[-2])
+
+text = "Programming is interesting"
+vowels = "aeiou"
+count = 0
+
+for ch in text.lower():
+    if ch in vowels:
+        count += 1
+
+print("Number of vowels:", count)
