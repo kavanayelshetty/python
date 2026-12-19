@@ -432,3 +432,17 @@ for num in list1:
         common.append(num)
 
 print("Common elements:", common)
+
+num = 153
+temp = num
+total = 0
+
+while temp > 0:
+    digit = temp % 10
+    total += digit ** 3
+    temp //= 10
+
+if total == num:
+    print("Armstrong number")
+else:
+    print("Not an Armstrong number")
