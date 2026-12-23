@@ -455,3 +455,15 @@ elif len(password) >= 6:
     print("Medium Password")
 else:
     print("Weak Password")    
+    
+    
+sentence = "python is easy and python is powerful"
+
+words = sentence.split()
+frequency = {}
+
+for word in words:
+    frequency[word] = frequency.get(word, 0) + 1
+
+for word, count in frequency.items():
+    print(word, ":", count)    
