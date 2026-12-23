@@ -447,15 +447,6 @@ if total == num:
 else:
     print("Not an Armstrong number")
     
-password = input("Enter your password: ")
-
-if len(password) >= 8 and any(c.isdigit() for c in password) and any(c.isupper() for c in password):
-    print("Strong Password")
-elif len(password) >= 6:
-    print("Medium Password")
-else:
-    print("Weak Password")    
-    
     
 sentence = "python is easy and python is powerful"
 
