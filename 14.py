@@ -486,3 +486,19 @@ def analyze_marks(marks):
 marks = [85, 90, 76, 88, 95]
 
 analyze_marks(marks)
+
+sentence = "python is easy and python is interesting"
+
+words = sentence.split()
+frequency = {}
+
+for word in words:
+    if word in frequency:
+        frequency[word] += 1
+    else:
+        frequency[word] = 1
+
+print("Word Frequency:")
+
+for word, count in frequency.items():
+    print(word, ":", count)
