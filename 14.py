@@ -472,3 +472,17 @@ print("Lowest Marks:", lowest)
 passed = sum(1 for mark in marks if mark >= 35)
 print("Students Passed:", passed)
 
+def analyze_marks(marks):
+    total = sum(marks)
+    average = total / len(marks)
+    highest = max(marks)
+    lowest = min(marks)
+
+    print("Total Marks:", total)
+    print("Average:", average)
+    print("Highest Marks:", highest)
+    print("Lowest Marks:", lowest)
+
+marks = [85, 90, 76, 88, 95]
+
+analyze_marks(marks)
