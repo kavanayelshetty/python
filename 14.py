@@ -502,3 +502,10 @@ print("Word Frequency:")
 
 for word, count in frequency.items():
     print(word, ":", count)
+ 
+numbers = [12, 45, 23, 67, 34]
+
+numbers = list(set(numbers))
+numbers.sort()
+
+print("Second largest number:", numbers[-2])    
