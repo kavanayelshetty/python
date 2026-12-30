@@ -509,3 +509,8 @@ numbers = list(set(numbers))
 numbers.sort()
 
 print("Second largest number:", numbers[-2])    
+
+text = "programming"
+
+for ch in set(text):
+    print(ch, ":", text.count(ch))
