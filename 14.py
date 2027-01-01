@@ -542,18 +542,3 @@ for i in range(1, num + 1):
 
 print("Factorial:", fact)
 
-text = "Hello Python"
-vowels = "aeiou"
-count = 0
-
-for ch in text.lower():
-    if ch in vowels:
-        count += 1
-
-print("Number of vowels:", count)
-
-numbers = [12, 45, 23, 67, 34]
-
-numbers.sort()
-
-print("Second largest number:", numbers[-2])
