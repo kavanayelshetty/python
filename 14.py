@@ -534,3 +534,15 @@ for num in numbers:
 print("Original list:", numbers)
 print("Without duplicates:", unique)    
 
+text = "python is easy and python is powerful"
+
+words = text.split()
+frequency = {}
+
+for word in words:
+    frequency[word] = frequency.get(word, 0) + 1
+
+print("Word frequency:")
+
+for word, count in frequency.items():
+    print(word, ":", count)
